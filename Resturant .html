@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Velvet Fork | Fine Dining</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ background:#100f0d;
+ color:#f8f3e9;
+ font-family:'Poppins',sans-serif;
+}
+:root{--gold:#d5b477;--muted:#aaa397}
+nav{
+ display:flex;justify-content:space-between;align-items:center;
+ padding:22px 8%;border-bottom:1px solid #30291f;
+ position:sticky;top:0;background:#100f0df2;z-index:10;
+}
+.logo{font-family:'Playfair Display';font-size:25px;color:var(--gold)}
+nav a{color:#eee;text-decoration:none;font-size:13px;margin-left:20px}
+nav a:hover{color:var(--gold)}
+.hero{
+ min-height:570px;display:flex;align-items:center;
+ padding:80px 9%;
+ background:linear-gradient(90deg,#100f0df5 15%,#100f0d70),
+ url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1600') center/cover;
+}
+.hero-content{max-width:650px}
+.tag{color:var(--gold);letter-spacing:5px;font-size:12px}
+h1{
+ font-family:'Playfair Display';font-size:clamp(44px,7vw,78px);
+ line-height:1.12;margin:20px 0;
+}
+h1 span{color:var(--gold)}
+.hero p{color:#d0c8bb;line-height:1.9;max-width:500px}
+.btn{
+ display:inline-block;margin-top:28px;padding:14px 27px;
+ background:var(--gold);color:#17130e;text-decoration:none;
+ font-size:13px;font-weight:600;letter-spacing:1px;
+}
+section{padding:85px 8%}
+.heading{text-align:center;margin-bottom:45px}
+.heading small{color:var(--gold);letter-spacing:4px}
+.heading h2{
+ font-family:'Playfair Display';font-size:42px;margin-top:12px;
+}
+.heading p{color:var(--muted);font-size:13px;margin-top:10px}
+.about{
+ display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center;
+}
+.about img{width:100%;height:390px;object-fit:cover}
+.about h2{font:42px 'Playfair Display';margin:15px 0}
+.about p{color:#bdb5a9;line-height:2;font-size:14px}
+.gold{color:var(--gold)}
+.menu-grid{
+ display:grid;grid-template-columns:repeat(3,1fr);gap:25px;
+}
+.food-card{
+ background:#191713;border:1px solid #393126;
+ transition:.3s;overflow:hidden;
+}
+.food-card:hover{transform:translateY(-7px);border-color:var(--gold)}
+.food-card img{width:100%;height:210px;object-fit:cover}
+.food-info{padding:20px}
+.food-info h3{font:22px 'Playfair Display'}
+.food-info p{font-size:12px;color:var(--muted);line-height:1.7;margin:10px 0}
+.price{color:var(--gold);font-size:18px;font-weight:600}
+.special{
+ text-align:center;background:linear-gradient(#100f0dd9,#100f0df0),
+ url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1400') center/cover;
+}
+.special h2{font:45px 'Playfair Display';margin:15px 0}
+.special p{color:#c8c0b4;line-height:2}
+.contact-grid{
+ display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center;
+}
+.contact-card{padding:30px 15px;background:#191713;border:1px solid #393126}
+.contact-card h3{font:22px 'Playfair Display';color:var(--gold);margin-bottom:12px}
+.contact-card p{font-size:13px;color:#c5bdb1;line-height:1.8}
+footer{
+ text-align:center;padding:35px 15px;border-top:1px solid #393126;
+ color:#aaa;font-size:12px;line-height:2;
+}
+footer strong{color:var(--gold)}
+@media(max-width:750px){
+ nav{padding:18px 5%;flex-wrap:wrap;gap:15px}
+ nav a{margin-left:8px;font-size:11px}
+ .hero{min-height:520px;padding:65px 7%}
+ section{padding:65px 6%}
+ .about{grid-template-columns:1fr;gap:25px}
+ .menu-grid{grid-template-columns:1fr}
+ .contact-grid{grid-template-columns:1fr}
+ .about img{height:280px}
+ .heading h2{font-size:34px}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+ <div class="logo">THE VELVET FORK</div>
+ <div>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#menu">Menu</a>
+  <a href="#contact">Contact</a>
+ </div>
+</nav>
+
+<header class="hero" id="home">
+ <div class="hero-content">
+  <div class="tag">WELCOME TO FINE DINING</div>
+  <h1>Where Taste Meets <span>Luxury.</span></h1>
+  <p>Experience unforgettable flavours, beautiful presentations and warm hospitality. Every dish tells a story of passion and perfection.</p>
+  <a href="#menu" class="btn">EXPLORE OUR MENU</a>
+ </div>
+</header>
+
+<section id="about">
+ <div class="about">
+  <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=900" alt="Restaurant interior">
+  <div>
+   <small class="gold">OUR STORY</small>
+   <h2>More Than Just A <span class="gold">Restaurant.</span></h2>
+   <p>Welcome to The Velvet Fork, where great food meets an elegant atmosphere. We believe dining should be an experience worth remembering.</p>
+   <p>Our chefs bring creativity, quality ingredients and passion to every plate. From intimate dinners to special celebrations, we make every visit memorable.</p>
+   <a href="#contact" class="btn">VISIT US</a>
+  </div>
+ </div>
+</section>
+
+<section id="menu">
+ <div class="heading">
+  <small>OUR SIGNATURE COLLECTION</small>
+  <h2>Discover Our Menu</h2>
+  <p>Carefully prepared favourites for every food lover.</p>
+ </div>
+
+ <div class="menu-grid">
+
+  <div class="food-card">
+   <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700" alt="Classic burger">
+   <div class="food-info">
+    <h3>Classic Gourmet Burger</h3>
+    <p>Juicy grilled patty, fresh vegetables and signature sauce.</p>
+    <div class="price">₹249</div>
+   </div>
+  </div>
+
+  <div class="food-card">
+   <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=700" alt="Pizza">
+   <div class="food-info">
+    <h3>Italian Special Pizza</h3>
+    <p>Fresh toppings, mozzarella and a delicious crispy crust.</p>
+    <div class="price">₹349</div>
+   </div>
+  </div>
+
+  <div class="food-card">
+   <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=700" alt="Pasta">
+   <div class="food-info">
+    <h3>Creamy Alfredo Pasta</h3>
+    <p>Rich creamy sauce, herbs and perfectly cooked pasta.</p>
+    <div class="price">₹299</div>
+   </div>
+  </div>
+
+  <div class="food-card">
+   <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=700" alt="Indian thali">
+   <div class="food-info">
+    <h3>Royal Indian Thali</h3>
+    <p>A delightful selection of traditional Indian favourites.</p>
+    <div class="price">₹279</div>
+   </div>
+  </div>
+
+  <div class="food-card">
+   <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=700" alt="Dessert">
+   <div class="food-info">
+    <h3>Chocolate Dessert</h3>
+    <p>Rich chocolate flavour for a perfect sweet ending.</p>
+    <div class="price">₹179</div>
+   </div>
+  </div>
+
+  <div class="food-card">
+   <img src="https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?w=700" alt="Fresh drink">
+   <div class="food-info">
+    <h3>Fresh Signature Mocktail</h3>
+    <p>A refreshing blend of fruity flavours and ice.</p>
+    <div class="price">₹149</div>
+   </div>
+  </div>
+
+ </div>
+</section>
+
+<section class="special">
+ <small class="gold">A PLACE TO REMEMBER</small>
+ <h2>Make Every Moment Special.</h2>
+ <p>Beautiful ambience, delicious food and exceptional hospitality.<br>
+ We look forward to welcoming you.</p>
+ <a href="#contact" class="btn">GET IN TOUCH</a>
+</section>
+
+<section id="contact">
+ <div class="heading">
+  <small>WE WOULD LOVE TO SEE YOU</small>
+  <h2>Contact & Visit Us</h2>
+  <p>Have a question or planning a visit? Get in touch.</p>
+ </div>
+
+ <div class="contact-grid">
+  <div class="contact-card">
+   <h3>Call Us</h3>
+   <p>+91 XXXXX XXXXX</p>
+  </div>
+  <div class="contact-card">
+   <h3>Our Location</h3>
+   <p>Your Restaurant Address<br>City, India</p>
+  </div>
+  <div class="contact-card">
+   <h3>Opening Hours</h3>
+   <p>Monday – Sunday<br>12:00 PM – 10:30 PM</p>
+  </div>
+ </div>
+
+ <div style="text-align:center;margin-top:35px">
+  <a class="btn" href="tel:+910000000000">CALL FOR RESERVATION</a>
+ </div>
+</section>
+
+<footer>
+ <strong>THE VELVET FORK</strong><br>
+ Fine Dining • Beautiful Memories • Exceptional Taste<br>
+ © 2026 The Velvet Fork. All Rights Reserved.
+</footer>
+
+</body>
+</html>
